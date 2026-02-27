@@ -13,4 +13,5 @@ router.get("/usuarios/:usu_id", DadosUsuarios);
 router.get("/allDataUser/:use_id", DadosUsuario);
 router.get("/lastDataUsers", UltimosDadosUsuarios);
 router.post("/esp", CadastroEsp)
+
 export default router;
